@@ -14,10 +14,17 @@ A simple command-line tool that checks how strong your password is.
 
 1. Make sure you have Python installed
 2. Clone this repository
-3. Run the program: python checker.py
+3. Run the program:
+
+```
+python checker.py
+```
 
 ## Example
+
+```
 Enter a password: Hello123
 Password strength: MEDIUM
 Score: 5 out of 7
 Tip: Add a special character like ! @ # $ %
+```
